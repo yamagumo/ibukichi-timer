@@ -32,8 +32,8 @@ def notify(title, message, icon=None):
 icon_path = os.path.join(os.path.dirname(__file__), "4_20241024153317.png")
 
 while True:
-    # 1〜10秒のランダム待機
-    wait_seconds = random.randint(1, 10)
+    # のランダム待機
+    wait_seconds = random.randint(1, 3600)
     
     now = time.strftime("%H:%M:%S")
     notify("ｺﾏﾂｲﾌﾞｷbot", f"ｺﾏﾂｲﾌﾞｷbotが {now} をお知らせするよ！", icon=icon_path)
